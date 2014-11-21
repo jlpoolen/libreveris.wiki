@@ -1,0 +1,1 @@
+**Abscissa** - (Abscissae Latin, pl) "X" coordinates (see ordinates)
