@@ -1,1 +1,1 @@
-**Abscissa** - (Abscissae Latin, pl) "X" coordinates (see ordinates)
+**Abscissa** - (_Abscissae_ Latin, pl) "X" coordinate; the horizontal coordinate (see ordinates)
